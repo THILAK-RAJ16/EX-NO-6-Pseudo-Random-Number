@@ -41,5 +41,4 @@ int main()
 ![Pseudorandom Number output](images/output.svg)
 
 ## Result
-## Result
 Implementation of pseudorandom number generation using the standard library is successful.
