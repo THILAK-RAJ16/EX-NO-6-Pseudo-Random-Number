@@ -29,3 +29,9 @@ OUTPUT:
 RESULT:
 Implementation of Pseudorandom Number Generation Using Standard library is successful.
 ```
+
+## Sample output
+
+![Sample output](images/output.svg)
+
+*Illustrative sample run; the supplied PDF did not include an output screenshot.*
