@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="832" height="446" viewBox="0 0 416 223">
-<rect width="416" height="223" fill="#ffffff"/>
-<g fill="#111111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.5" font-weight="400">
-<text x="8" y="25">Number of pseudo-random numbers: 5</text>
-<text x="8" y="53">Pseudo Random Numbers:</text>
-<text x="8" y="81">1744311276</text>
-<text x="8" y="109">441746490</text>
-<text x="8" y="137">663105731</text>
-<text x="8" y="165">980766501</text>
-<text x="8" y="193">2140297741</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="280" viewBox="0 0 620 280">
+<rect width="620" height="280" rx="12" fill="#111827"/>
+<g font-family="monospace" font-size="18" font-weight="400">
+<text x="32" y="46" fill="#f9fafb">Number of pseudo-random numbers: 5</text>
+<text x="32" y="78" fill="#f9fafb">Pseudo Random Numbers:</text>
+<text x="32" y="110" fill="#f9fafb">1744311276</text>
+<text x="32" y="142" fill="#f9fafb">441746490</text>
+<text x="32" y="174" fill="#f9fafb">663105731</text>
+<text x="32" y="206" fill="#f9fafb">980766501</text>
+<text x="32" y="238" fill="#f9fafb">2140297741</text>
+</g>
+</svg>
