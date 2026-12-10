@@ -36,21 +36,10 @@ int main()
 }
 ```
 
-## Sample Output
-Example format (the values vary because the generator is seeded with the current time):
-```text
-Enter the number of random numbers: 5
-Pseudo Random Numbers:
-1804289383
-846930886
-1681692777
-1714636915
-1957747793
-```
+## Output
 
-![Pseudorandom number generation sample output](images/output.svg)
+![Pseudorandom Number output](images/output.svg)
 
-> **Output image note:** The supplied PDF has an empty OUTPUT section. Random values are illustrative and will differ between runs.
-
+## Result
 ## Result
 Implementation of pseudorandom number generation using the standard library is successful.
